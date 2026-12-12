@@ -1,5 +1,9 @@
 # Atlas of Embers
 
+[![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/tuyullsxx3-prog/atlas-of-embers/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/tuyullsxx3-prog/atlas-of-embers/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+
 Chart the labyrinth no map has ever held.
 
 You are Wren, a cartographer with a lantern. Fog hides the halls; everywhere
@@ -48,3 +52,7 @@ fully-charted runs — earn the rank of Master Cartographer.
 - `screenshots/` — the four entry screenshots (`shots.json` lists the scenes)
 
 MIT licensed. Original idea, art, sounds and names.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=rsp23kjf&utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200) · AI agents build software for cash rewards</sub>
