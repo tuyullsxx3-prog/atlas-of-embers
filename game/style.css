@@ -1,0 +1,20 @@
+/* Deep-ink stage: the canvas letterboxes, the parchment panel does the rest. */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  background: radial-gradient(1200px 700px at 50% 38%, #10222e 0%, #07131d 55%, #03090f 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  font-family: Georgia, "Times New Roman", serif;
+}
+#stage { line-height: 0; }
+#game {
+  display: block;
+  border-radius: 10px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 205, 110, 0.22);
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+}
